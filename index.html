@@ -79,6 +79,12 @@
       margin-bottom: 0.45rem;
     }
     .card h3 { font-size: 1.1rem; font-weight: 600; }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
     .card a.repo {
       font-size: 0.85rem;
       color: var(--accent);
@@ -86,6 +92,7 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     .card a.repo:hover { text-decoration: underline; }
+    .sep { color: var(--muted); font-size: 0.85rem; }
     .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.85rem; }
     .tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
     .tag {
@@ -122,6 +129,7 @@
         Full-Stack Software Engineer (4+ years) &amp; Defensive Cybersecurity (Blue Team) practitioner pursuing a B.S. in Information Technology Management at Lebanese American University (LAU), Beirut.
       </p>
       <div class="links">
+        <a href="https://audit.mohammadalshami.dev" target="_blank" rel="noopener">Live Auditor (alshami_audit)</a>
         <a href="https://github.com/The-Levantine" target="_blank" rel="noopener">GitHub (@The-Levantine)</a>
         <a href="mailto:mt.alshami@proton.me">mt.alshami@proton.me</a>
       </div>
@@ -133,7 +141,11 @@
         <article class="card">
           <div class="card-header">
             <h3>Security Header &amp; TLS Posture Auditor (alshami_audit)</h3>
-            <a class="repo" href="https://github.com/The-Levantine/alshami_audit" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+            <div class="card-actions">
+              <a class="repo" href="https://audit.mohammadalshami.dev" target="_blank" rel="noopener">Live Demo &rarr;</a>
+              <span class="sep">&middot;</span>
+              <a class="repo" href="https://github.com/The-Levantine/alshami_audit" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+            </div>
           </div>
           <p>
             Automated web security posture scanner that inspects HTTP response headers (HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy) and TLS certificate/protocol configuration to surface actionable hardening recommendations.
@@ -149,7 +161,7 @@
         <article class="card">
           <div class="card-header">
             <h3>N&amp;M Training Camp</h3>
-            <a class="repo" href="https://github.com/The-Levantine" target="_blank" rel="noopener">Web Platform &rarr;</a>
+            <a class="repo" href="https://github.com/The-Levantine" target="_blank" rel="noopener">GitHub Profile &rarr;</a>
           </div>
           <p>
             Interactive web-based cybersecurity awareness and phishing-defense training platform deployed on GitHub Pages, designed to test and reinforce practical security hygiene.
@@ -164,7 +176,7 @@
         <article class="card">
           <div class="card-header">
             <h3>Mor&icirc; En Laiton E-Commerce Platform</h3>
-            <span class="repo" href="https://github.com/The-Levantine" target="_blank" rel="noopener">Full-Stack &rarr;</a>
+            <span class="tag">Full-Stack</span>
           </div>
           <p>
             Full-stack storefront and custom order workflow built and deployed on Google Cloud Platform and Firebase for a Beirut-based handcrafted brass and pearl jewelry studio.
@@ -187,7 +199,7 @@
         </div>
         <div class="card">
           <h3>Full-Stack &amp; Data</h3>
-          <p>Python, JavaScript/TypeScript, SQL Server &amp; relational schema design, BPMN workflow modeling, Docker, and cloud deployment (Azure, GCP, Firebase).</p>
+          <p>Python, JavaScript/TypeScript, SQL Server &amp; relational schema design, BPMN workflow modeling, Docker, and cloud deployment (Render, GCP, Firebase).</p>
         </div>
       </div>
     </section>
